@@ -1,0 +1,79 @@
+Datos registró
+
+    • Nombre completo paciente
+    • Sexo biológico
+    • Genero
+    • Edad 
+    • Fecha de nacimiento
+    • Nacionalidad
+    • Lugar de nacimiento
+    • Procedencia
+    • Residencia
+    • Dirección domiciliaria
+    • Ocupación 
+    • Profesión 
+    • Situación laboral
+    • Lugar de trabajo
+    • Numero de celular paciente
+    • Contacto de emergencia
+    • Numero de contacto de emergencia
+    • Parentesco de contacto de emergencia
+    • Carnet de identidad
+    • Extensión
+    • Estado civil
+    • Tipo de seguro (institución aseguradora)
+    • Religion
+    • Correo electrónico
+
+
+PRECONSULTA
+Factores de riesgo cardiovascular (si/no)
+    • Hipertensión arterial
+    • Dislipemia
+    • Diabetes mellitus
+    • Tabaquismo
+    • Obesidad /sobrepeso
+    • Sedentarismo
+    • Enfermedad renal crónica
+    • Síndrome metabólico
+    • Enfermedades inflamatorias crónicas
+    • Enfermedad autoinmune
+    • Apnea obstructiva del sueño
+    • Preeclampsia, diabetes gestacional o hipertensión gestacional
+    • Menopausia precoz
+
+
+Factores de riesgo social
+    • Consumo de drogas
+    • Estrés crónico
+    • Depresión
+    • Aislamiento social
+    • Mal sueño
+    • Contaminación ambiental
+    • Consumo excesivo de alcohol
+Antecedentes familares cardiovasculares (familia 1er grado, con enfermedad del corazón prematura)
+    • Infarto agudo de miocardio o enfermedad coronaria precoz en un familiar de primer grado (hombre menor de 55 años o mujer menor de 65)
+    • Muerte súbita cardíaca en un familiar joven
+    • ACV precoz (hombre menor de 55 años o mujer menor de 65)
+    • Hipercolesterolemia familiar
+    • Lipoproteína(a) elevada
+    • Hipertensión arterial familiar
+    • Diabetes mellitus familiar
+    • Miocardiopatías hereditarias (hipertrófica, dilatada, arritmogénica)
+    • Canalopatías (síndrome de QT largo, síndrome de Brugada)
+    • Cardiopatías congénitas
+    • Enfermedades de la aorta hereditarias (síndrome de Marfan, válvula aórtica bicúspide)
+
+ANTECEDENTES PERSONALES NO CARDIOVASCULARES (si/no)
+•	Enfermedades renales: 
+•	Enfermedades respiratorias: 
+•	Enfermedades endocrinológicas: 
+•	Enfermedades neurológicas: 
+•	Enfermedades hematológicas:
+•	Enfermedades oncológicas:
+•	Antecedentes quirúrgicos:
+•	Antecedentes transfusionales:
+•	Alergias medicamentosas:
+
+
+ 
